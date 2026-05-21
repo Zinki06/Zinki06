@@ -66,4 +66,4 @@ AI 로보틱스 학부 연구생으로 자연어·시각·제스처를 잇는 �
 ### 연락처
 - GitHub: [@Zinki06](https://github.com/Zinki06)
 - Email: [jimmy.byeon@sju.ac.kr](mailto:jimmy.byeon@sju.ac.kr)
-- Lab: [Interactive Robotics Lab](https://sites.google.com/view/interactive-robotics-lab)
+- Lab: Interactive Robotics Lab
