@@ -66,4 +66,4 @@ Prototyping safety-aware collaboration pipelines at the Interactive Robotics Lab
 ### Contact
 - GitHub: [@Zinki06](https://github.com/Zinki06)
 - Email: [jimmy.byeon@sju.ac.kr](mailto:jimmy.byeon@sju.ac.kr)
-- Lab: [Interactive Robotics Lab](https://sites.google.com/view/interactive-robotics-lab)
+- Lab: Interactive Robotics Lab
